@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { appName } from '../site';
+
+const description = 'KPML Platform is the internal workspace for managing KPML infrastructure.';
+---
+
+<Layout {description}>
+  <section class="hero relative isolate overflow-hidden rounded-3xl bg-forest px-6 py-18 text-white sm:px-12 sm:py-24 lg:px-16">
+    <div class="relative max-w-2xl">
+      <h1 class="text-5xl leading-[0.98] font-semibold tracking-[-0.06em] sm:text-7xl">{appName}</h1>
+      <p class="mt-7 max-w-md text-xl leading-8 text-mist">
+        Big things are happening. It’s mostly infrastructure.
+      </p>
+    </div>
+  </section>
+
+  <section class="mt-10 max-w-2xl sm:mt-14 sm:px-1" aria-labelledby="access-heading">
+    <h2 id="access-heading" class="text-2xl font-semibold tracking-tight">Platform access</h2>
+    <p class="mt-3 max-w-lg leading-7 text-muted">
+      Authorized users sign in through Amazon Cognito.
+    </p>
+  </section>
+</Layout>

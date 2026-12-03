@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f5f7f3;
+  --color-ink: #17241d;
+  --color-muted: #46564b;
+  --color-forest: #102e24;
+  --color-mist: #c4dece;
+  --color-line: #d3ddd4;
+}
+
+@layer base {
+  a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .shell {
+    width: min(100% - 2rem, 68rem);
+    margin-inline: auto;
+  }
+
+  .nav-link,
+  .text-link {
+    text-underline-offset: 0.25em;
+  }
+
+  .nav-link:hover,
+  .nav-link[aria-current='page'],
+  .text-link {
+    text-decoration: underline;
+  }
+
+  .hero::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    content: '';
+    background:
+      linear-gradient(90deg, transparent calc(100% - 1px), #b2e8c92b 0),
+      linear-gradient(transparent calc(100% - 1px), #b2e8c92b 0),
+      radial-gradient(ellipse at 100% 20%, #5caa7a63, transparent 70%);
+    background-size: 40px 40px, 40px 40px, auto;
+    mask-image: linear-gradient(90deg, transparent 20%, #000 100%);
+  }
+}
